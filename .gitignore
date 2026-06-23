@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+
+# Large data files
+/data/movies.json
+/data/golden_dataset.json
+
+# Cache (auto-generated)
+/cache/
+
+# Environment
+.env
+
+# Windows metadata
+*:Zone.Identifier
