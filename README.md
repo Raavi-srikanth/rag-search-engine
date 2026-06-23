@@ -2,7 +2,6 @@
 
 A full-stack **Retrieval-Augmented Generation (RAG)** search engine built from scratch on a dataset of 5,000 movies. Implements keyword search, semantic search, hybrid search, multimodal image search, and LLM-powered answer generation.
 
-Built as part of the [Boot.dev RAG course](https://www.boot.dev).
 
 ---
 
